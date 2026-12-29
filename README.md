@@ -1,0 +1,1 @@
+Aset pengingat harian pribadi.
